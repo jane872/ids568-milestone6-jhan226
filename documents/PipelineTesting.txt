@@ -1,0 +1,20 @@
+1. What is the main function of RAG?
+Augments generation with retrieved external knowledge for accuracy.
+2. What are the characteristics of an Agentic AI system?
+Autonomous, multi-step reasoning, tool use, memory, and adaptability.
+3. Why can RAG reduce hallucinations?
+Grounds responses in retrieved facts, reducing fabricated outputs.
+4. What is the role of a vector database in RAG?
+Stores embeddings for fast semantic similarity search.
+5. What are the common strategies for document chunking?
+Fixed-length, semantic, sliding window, and structure-based chunking.
+6. What are the recommendations for 7B-14B open-source LLMs?
+Use quantization, LoRA tuning, and optimize for local inference.
+7. What is the difference between Ollama and vLLM?
+Ollama for local deployment; vLLM for high-throughput serving.
+8. What is the complete workflow of retrieval augmentation?
+Query → retrieve → rerank → build context → generate → output.
+9. How to evaluate the effectiveness of a RAG system?
+Measure accuracy, recall, relevance, and user satisfaction.
+10. How do Agents choose to use tools?
+Select tools based on task needs and intermediate reasoning.
